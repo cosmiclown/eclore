@@ -1,5 +1,5 @@
 +++
-title = "Pratique somatique"
+title = "Pratique somatique : cultiver la sécurité"
 description = ""
 template = "page.html"
 [extra]

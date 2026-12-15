@@ -167,6 +167,23 @@ ul {
 
 
 
+/* TABLES *****************************************************************/
+
+table {
+  margin-top: 1rem;
+}
+
+table, th, td {
+  border: 1px solid;
+  text-align: justify;
+  hyphens: auto;
+}
+
+th, td {
+  padding: 0.5rem;
+}
+
+
 /* IMAGES *****************************************************************/
 
 img {
