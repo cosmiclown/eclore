@@ -21,7 +21,7 @@ La thérapie consiste à arrêter progressivement ces comportements de protectio
 | Recherches : chercher des causes ou des solutions aux symptômes (notamment sur internet). | Arrêter les recherches et se concentrer sur la thérapie. |
 | Compensations : comportements répétitifs (voire compulsifs) visant à calmer le plus rapidement possible les symptômes : s'étirer plusieurs fois par jour, utiliser systématiquement des coussins pour s'assoir... | Est-ce que vous le feriez si vous n'aviez pas de symptômes ? Si la réponse est non, arrêtez progressivement. Si la réponse est oui, vous pouvez la continuer sans problème. |
 | Contraintes auto-imposées : s'imposer des choses (un régime alimentaire strict, une activité physique quotidienne...) ou s'en interdire (une activité, une sortie, un aliment...) à cause des symptômes, sans que ce soit une envie. | Diminuer les contraintes, se recentrer sur ce qui nous donne du plaisir et de la joie. |
-| Anticipation : scanner son corps avant une activité, prendre un médicament "au cas où", imaginer des scénarios catastrophe... | Revenir au présent, remplacer les anticipations négatives par des anticipations positives ("ça va bien se passer"). |
+| Anticipations : scanner son corps avant une activité, prendre un médicament "au cas où", imaginer des scénarios catastrophe... | Revenir au présent, remplacer les anticipations négatives par des anticipations positives ("ça va bien se passer"). |
 | Évitements : éviter certaines choses (mouvements, activités, situations...) à cause des symptômes. | S'exposer petit à petit aux choses évitées, reprendre ses activités, écouter ses envies, vivre sa vie. |
 {% </accordion> %}
 
@@ -47,7 +47,7 @@ Se reconnecter à nos désirs et envies (dont les symptômes nous ont souvent co
 {% <accordion title="Comment reprendre une activité ?"> %}
 Pour reprendre une activité (porter une charge, pratiquer un sport...), commencez par de petites expositions (courte durée, faible intensité).
 
-Utilisez la [pratique somatique](/pratique-somatique) (messages de sécurité, repérage somatique) afin de créer autant que possible de la sécurité. Vous pouvez également pratiquer des anticipation positives avant les expositions, en vous imaginant faire l'activité de manière joyeuse, agréable et sans symptômes.
+Utilisez la [pratique somatique](/pratique-somatique) (messages de sécurité, repérage somatique) afin de créer autant que possible de la sécurité. Vous pouvez également pratiquer des anticipations positives avant les expositions, en vous imaginant faire l'activité de manière joyeuse, agréable et sans symptômes.
 
 Au début, il est probable que le cerveau déclenche des symptômes (pendant ou après), car il a associé cette activité à du danger. 
 
